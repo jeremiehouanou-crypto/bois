@@ -1,0 +1,17 @@
+{
+  "projectId": "72999410",
+  "functions": {
+    "contact": {
+      "hasChanged": false,
+      "hash": "05957619b724d839857989f131bd1815d48cf3068c8ffe7a1ad0e9a1ec077a13"
+    },
+    "newsletter": {
+      "hasChanged": false,
+      "hash": "44e6bf4233c324283f2d9cb122cbb819c5e54310b29dd9c9e349e5e2656a6710"
+    },
+    "order-emails": {
+      "hasChanged": false,
+      "hash": "b535b599ae539e5fbe768a8c7b8164ee0d57cee6b9c3b671498dc999242b5f21"
+    }
+  }
+}
